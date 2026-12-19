@@ -3,6 +3,7 @@ class contact_us:
         self.page = page
 
         # Contact Us
+        #Contact
         self.ContactUs = page.locator('(//a[@href="https://www.tranktechnologies.com/contact-us"])[1]')
         self.Name = page.locator('(//input[@name="name"])[2]')
         self.Email = page.locator('(//input[@name="email"])[2]')
